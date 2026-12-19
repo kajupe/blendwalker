@@ -62,7 +62,7 @@ You should name files using underscores_instead_of_spaces_like_this, and the nam
 * **You can be Fancy**  
 This page is based on [Just The Docs] and lets us do a lot of fun things if we want, outside of regular markdown documents. You can write whatever html and css and javascript you want really. If you have an idea for something you want laid out in a specific way, it's probably possible, and those languages have a lot of resources for learning. The [Just The Docs] page also has a lot of information on how to make things.    
 * **Look at the Example Page**  
-There's an unlisted page you can use as a reference for a bunch of stuff. You can go to it [here](./example_page), but it's most useful to look at as a markdown file, which you can do in the [GitHub repo](https://github.com/kajupe/blendwalker/blob/main/docs/example_page.md)  
+There's an unlisted page you can use as a reference for a bunch of stuff. You can go to it [here](./example_page), but it's most useful to look at as a markdown file, which you can do in the [GitHub repo]({{ site.data.links.github_repo }}/blob/main/docs/example_page.md?plain=1)  
 * **Add yourself as an Author**  
 If you've made something, we want people to know that it was you who did it! You should add yourself as an Author to your page. There's a guide for that in the [example page](./example_page#authors).
 
@@ -78,9 +78,9 @@ If it's just a quick little example you made and you don't want to bloat the pag
 An example of how to credit an image can be found on the [example page](./example_page#images--videos).
 
 
-[the blendwalker repository]: https://github.com/kajupe/blendwalker/
-[feature request on github]: https://github.com/kajupe/blendwalker/issues
+[the blendwalker repository]: {{ site.data.links.github_repo }}
+[feature request on github]: {{ site.data.links.github_repo }}/issues
 [project manager]: #project-managers
-[GitHub Desktop]: https://desktop.github.com/download/
-[Ruby]: https://rubyinstaller.org/
-[Just The Docs]: https://just-the-docs.github.io/just-the-docs/
+[GitHub Desktop]: {{ site.data.links.github_desktop }}
+[Ruby]: {{ site.data.links.ruby }}
+[Just The Docs]: {{ site.data.links.justthedocs }}

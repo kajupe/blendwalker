@@ -26,12 +26,12 @@ A bit of a no-brainer to start. Make sure that you have the game installed and t
 
 ### XIVLAUNCHER
 An alternate FFXIV launcher that is used to set up your in-game tools! It also helps you with logging in way faster too!  
-Go to this website and follow the instructions for installation: [XIVLauncher Installation Guide](https://goatcorp.github.io/)
+Go to this website and follow the instructions for installation: [XIVLauncher Installation Guide]({{ site.data.links.xivlauncher }})
 
 ### BLENDER
 Blender is a free 3D software that we use for FFXIV animations! It is built as a sort of "jack-of-all-trades". 3D animation is not just about the "animation", you may consider changing textures, making effects, compositing, tweaking character models and more! Blender CAN do it all very competently, however there may be far better choices for specific things!  
-Download the latest version of Blender here: [Blender Download](https://www.blender.org/download/)  
-Alternatively you could use [Blender Launcher](https://victor-ix.github.io/Blender-Launcher-V2/) for an easier way to manage and update multiple Blender versions
+Download the latest version of Blender here: [Blender Download]({{ site.data.links.blender }})  
+Alternatively you could use [Blender Launcher]({{ site.data.links.blender_launcher }}) for an easier way to manage and update multiple Blender versions
 
 
 
@@ -52,7 +52,7 @@ Meddle is the ONE in-game tool you need to get your character, weapons, items an
 
 You install Meddle through Dalamud, which appears when you start the game via the XIVLauncher! 
 
-Follow the instructions here to install Meddle! [Meddle Website and Installation Guide](https://github.com/PassiveModding/Meddle)
+Follow the instructions here to install Meddle: [Meddle GitHub and Installation Guide]({{ site.data.links.meddle }})
 
 Once you have the plug-in enabled in your game. You can go ahead and open it up! 
 You should see a menu like so:
@@ -62,29 +62,29 @@ You should see a menu like so:
 Ensure your character (or another character if you wish!) is selected in the dropdown menu, and hit `Export All Models`. Ensure that you also export the additional .mtrl files, just so you have them! They will be used for an optional add-on later to make your equipment look better!  
 Export it to a location you can find easily!  
 
-Weapons are exported separately, below the character section, unless you click `Export All Models With Attaches`.
 {: .highlight }
+Weapons are exported separately, below the character section, unless you click `Export All Models With Attaches`.
 
 If you need more in-depth instructions on how to export from Meddle, check out the [tutorial page about that](../tutorials/individual_pages/tutorial_exporting_with_meddle_kaj).
 
 <br>
 
 {: .note }
-A lot of the required Blender add-ons you'll read about below can be installed via the [FFXIV Blender Plugins Master Repository](https://github.com/ShinoMythmaker/FFXIV-Blender-Plugins). It's recommended to use this method rather than individual installs, simply because it's easier. In the end, all that matters is *that* you install them, not *how* you install them.
+A lot of the required Blender add-ons you'll read about below can be installed via the [FFXIV Blender Plugins Master Repository]({{ site.data.links.blender_plugins_repo }}). It's recommended to use this method rather than individual installs, simply because it's easier. In the end, all that matters is *that* you install them, not *how* you install them.
 
 {: .note }
 If Blender was RECENTLY updated, then the tools we use *may* need to be updated in order to work! If you suspect to have these issues, please contact the respective creators and they'll give you a status update.
 
 ### AETHERBLEND
 AetherBlend is a BLENDER add-on that you will use to import the files you exported from the game via Meddle!  
-Open Blender and follow instructions here to install AetherBlend: [AetherBlend Installation Guide](https://aetherblend.mythmaker-studio.com/installation.html)
+Open Blender and follow instructions here to install AetherBlend: [AetherBlend Installation Guide]({{ site.data.links.aetherblend_install }})
 
 {: .highlight }
 It is mentioned in the instructions, but ensure that Rigify (an add-on that is INCLUDED in Blender) is also enabled for AetherBlend to work!
 
 ### MEDDLE TOOLS
 Meddle Tools is the BLENDER add-on that you will use to import things OTHER than characters! Monsters, Environment, Items etc. But even if you plan on only importing characters, AetherBlend requires Meddle Tools to be installed.  
-Open Blender and follow instructions here to install Meddle Tools: [Meddle Tools Installation Guide](https://github.com/PassiveModding/MeddleTools)
+Open Blender and follow instructions here to install Meddle Tools: [Meddle Tools Installation Guide]({{ site.data.links.meddletools }})
 
 ---
 

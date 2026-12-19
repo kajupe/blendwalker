@@ -84,7 +84,8 @@ The simplest way to add an image is with markdown like this:
 
 You can also use html, but you might need to specify the maximum allowed width so it doesn't clip outside of the page if the base size is too big:
 
-<img src="../assets/branding/header.webp" alt="Alt Text Goes Here" style="max-width:100%;" class="no-lightbox">
+<img src="{% link assets/branding/header.webp %}" alt="Alt Text Goes Here" style="max-width:100%;" class="no-lightbox">
+<!-- NOTE: This link is made using Liquid, which is a bit more robust. You can read more about it in the Links section! -->
 
 Images will by default be clickable to open in what's called a lightbox, no matter which method you add them with. If you want this to NOT be the case, use the html method and add the class `no-lightbox`, as with the example above.
 
@@ -104,23 +105,41 @@ Clicking on an Author will take you to their entry in the [About Us](./about_us)
 <!-- LINKS -->
 
 # Links
-Links are pretty neat and really easy.  
+## External Links
+External Links are links that go to other websites, not Blendwalker!  
 [Here's a link to an external website](https://http.cat/)  
 If you want to re-use [rickroll] the same link in [rickroll] multiple places you [rickroll] can do it like [rickroll] this! (The URL is defined below)  
-Here's how to link to a [specific header](#text)  
+
+If you're linking to something that could be linked to on other pages as well, for example a tool or resource, it's good to instead add the link in the `links.yaml` database located in `blendwalker/_data`.  
+This way, if the link changes in the future or something, it only needs to be updated in that one file. For example, if the blendwalker github repository changes to be somewhere else, it's easy to update!
+
+Here's a link made using that method: [GitHub Repo]({{ site.data.links.github_repo }})  
+And another, but with HTML: <a href="{{ site.data.links.github_repo }}">GitHub Repo</a>  
+It uses something called Liquid to essentially generate the links everywhere they need to be, based on what's in the `links.yaml` file.
+
+## Internal Links
+Internal Links go to other places within Blendwalker!  
+Here's how to link to a [specific header](#text) on the same page.  
 Here's how to link to a [specific header on another page](./contributing#make-something)  
+
+{: .important }
+This method is not as reliable as using Liquid, which is explained a bit further down!
+
 It's important to note that you shouldn't include the file extension of pages you link to, because while they might me `.md` now they'll be converted to `.html` later.  
 Links in HTML are made by wrapping your text in an `<a>` element and setting the `href` tag like so: <a href="https://kajupe.github.io/blendwalker/">Here's a link!</a>
-
-[rickroll]: https://www.youtube.com/watch?v=dQw4w9WgXcQ
 
 Please also note that links to assets (not websites) have to be relative to the current file.  
 For example, to link to a page next to this one in the folder structure like `contributing.md`, the link should start with `./` to designate it's in the same folder as this file.  
 To link to a page in the assets folder, use `../assets/`, for example `../assets/branding/header.webp`. Going from this file in the `docs` directory, `../` takes us out into the root `blendwalker` folder, then from there we can navigate like usual. Into the assets folder, then the branding folder, then specifying the file.
 
+[rickroll]: https://www.youtube.com/watch?v=dQw4w9WgXcQ
+
+## Liquid
 There's another way to make links to other pages too, like [this]({% link index.md %}).  
-This uses Liquid to create a link from the project root. It's the most robust way to make links especially when going to and from the main index.md page since that is outside of the `docs` folder. You can see them in use on that page.  
-This type of link has to direct to a page, not a folder, and must include the file's extension. If you make a mistake in formatting the link you'll notice easily because the console will start screaming at you.
+This uses **Liquid** to create a link from the project root. It's the most robust way to make links especially when going to and from the main index.md page since that is outside of the `docs` folder. You can see them in use on that page.  
+This type of link has to direct to a file, not a folder, and must include the file's extension. If you make a mistake in formatting the link you'll notice easily because the console will start screaming at you.
+
+This method works for any type of file, meaning it works on images too!
 
 
-[Just The Docs]: https://just-the-docs.github.io/just-the-docs/
+[Just The Docs]: {{ site.data.links.justthedocs }}

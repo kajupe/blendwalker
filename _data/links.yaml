@@ -1,0 +1,43 @@
+########## EXTERNAL LINKS DATABASE ##########
+
+# By keeping links here, we can easily change them if URLs change or whatnot.
+# In pages, reference them for example with this markdown:
+# Check out our [GitHub Repository]({{ site.data.links.github_repo }})
+# Or like this in html:
+# <p>Check out our <a href="{{ site.data.links.github_repo }}">GitHub Repository</a></p>
+
+
+### BLENDWALKER LINKS ###
+github_repo: https://github.com/kajupe/blendwalker
+
+
+### TOOLS ###
+# Directly Blender
+blender: https://www.blender.org/download/
+blender_launcher: https://victor-ix.github.io/Blender-Launcher-V2/
+
+# Platforms for interacting with XIV
+xivlauncher: https://goatcorp.github.io/
+textools: https://www.ffxiv-textools.net/
+
+# Addons for XIV or Blender
+blender_plugins_repo: https://github.com/ShinoMythmaker/FFXIV-Blender-Plugins
+aetherblend: https://aetherblend.mythmaker-studio.com/
+aetherblend_github: https://github.com/ShinoMythmaker/Aetherblend
+aetherblend_install: https://aetherblend.mythmaker-studio.com/guides/installation
+meddle: https://github.com/PassiveModding/Meddle
+meddletools: https://github.com/PassiveModding/MeddleTools
+ffgear: https://github.com/kajupe/FFGear
+
+
+### RESOURCES ###
+polyhaven: https://polyhaven.com/
+superhive: https://superhivemarket.com/
+trueref: https://trueref.io/
+trueref_free: https://community.trueref.io/free_references
+
+
+### OTHER ###
+justthedocs: https://just-the-docs.github.io/just-the-docs/
+ruby: https://rubyinstaller.org/
+github_desktop: https://desktop.github.com/download/

@@ -20,7 +20,7 @@ Various 3D assets like Models, Materials, Effects, etc.
 </div>
 All assets on Poly Haven are free, available to use under the CC0 license, and are of very high quality! The library isn't the biggest (especially when it comes to models), but it's definitely not small.  
 None of the assets are made with AI.  
-[Main Page](https://polyhaven.com/)
+[Main Page]({{ site.data.links.polyhaven }})
 
 ## Superhive
 <div class="custom-tags">
@@ -28,4 +28,4 @@ None of the assets are made with AI.
 </div>
 Superhive, previously Blender Market, is the primary marketplace for Blender products. It mostly has addons and asset-packs, but you can really find anything.  
 Things here *could* be made with AI, there is no guarantee of the contrary.  
-[Main Page](https://superhivemarket.com/)
+[Main Page]({{ site.data.links.superhive }})
